@@ -1,0 +1,6 @@
+Sales Summary
+----------------------------
+ Total Sales: $5,000.00
+
+ Details:
+  sales.json: $5,000.00
